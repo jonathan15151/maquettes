@@ -1,0 +1,91 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Boutique Forge et Céramiques, boutique de cadeaux et décoration à Montauban</title><meta name="description" content="Boutique Forge et Céramiques, boutique de cadeaux et décoration à Montauban. 43 rue de la République, 82000 Montauban. Tél. 05 63 63 93 97."><meta property="og:type" content="website"><meta property="og:title" content="Boutique Forge et Céramiques, Montauban"><meta property="og:description" content="Boutique Forge et Céramiques, boutique de cadeaux et décoration à Montauban. 43 rue de la République, 82000 Montauban. Tél. 05 63 63 93 97."><meta property="og:image" content="https://jonathan15151.github.io/maquettes/photos/deco-1.webp"><meta property="og:locale" content="fr_FR"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%278%27%20fill%3D%27%237d5a1c%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2746%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%2Csans-serif%27%20font-weight%3D%27700%27%20font-size%3D%2740%27%20fill%3D%27%23fff%27%3EB%3C%2Ftext%3E%3C%2Fsvg%3E"><meta name="theme-color" content="#2e2a26"><link rel="stylesheet" href="../fonts/figtree.css"><style>:root{--fonce:#2e2a26;--accent:#7d5a1c;--clair:#f3f2ef;--police:"Figtree";--gras:500}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--clair);color:var(--fonce);font:400 1.0625rem/1.55 var(--police),system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-underline-offset:.2em}
+h1,h2,p,ol,dl,dd,figure{margin:0;padding:0}ol{list-style:none}
+h1,h2{text-wrap:balance;letter-spacing:-.02em}h1{line-height:1;font-weight:var(--gras)}h2{font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.08;font-weight:var(--gras)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.info{background:var(--accent);color:#fff;font-size:.9rem;padding:.55rem var(--m);text-align:center}
+:root{--m:clamp(1.25rem,4.4vw,5rem)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.1rem;padding:.6rem 1.5rem;border-radius:.35rem;background:var(--accent);color:#fff;font-weight:600;text-decoration:none;transition:filter .2s}
+.btn:hover{filter:brightness(1.15)}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center}.acts a:not(.btn){font-weight:600;padding:.6rem 0}
+.menu{display:flex;gap:.3rem 1.6rem;flex-wrap:wrap}.menu a{text-decoration:none;padding:.4rem 0}.menu a:hover{text-decoration:underline}
+.ouv p{font-size:clamp(1.1rem,1.35vw,1.4rem);line-height:1.4;max-width:30ch}
+.live{font-weight:600}
+/* faisceau : photo taillée en biais sur fond sombre */
+.faisceau{display:grid;grid-template-columns:1fr minmax(0,3.1fr) minmax(0,2.4fr);min-height:min(92svh,62rem);background:var(--fonce);color:var(--clair)}
+.faisceau .menu{flex-direction:column;padding:var(--m) 0 0 var(--m)}
+.faisceau .ph{clip-path:polygon(14% 0,100% 0,78% 100%,0 100%);position:relative}.faisceau .ph img{position:absolute;inset:0}
+.faisceau .mots{align-self:center;padding:var(--m) var(--m) var(--m) 0;display:grid;gap:1.5rem;margin-left:-1.5vw}
+.faisceau h1{font-size:min(clamp(2.8rem,6.6vw,7.4rem),calc(34vw / var(--long)))}
+.faisceau .menu+.ph+.mots .btn{background:var(--clair);color:var(--fonce)}
+/* diptyque : deux photos jointes, nom posé sur la jointure */
+.diptyque{display:grid;grid-template-columns:5fr 7fr;grid-template-rows:auto minmax(0,1fr) auto;min-height:min(94svh,64rem);background:#fff}
+.diptyque .menu{grid-column:1/3;justify-content:center;padding:1.1rem var(--m)}
+.diptyque .ph{min-height:46svh;position:relative}.diptyque .ph img{position:absolute;inset:0}
+.diptyque h1{font-size:min(clamp(2.6rem,6.2vw,7rem),calc(37vw / var(--long)));text-align:right;padding:1.6rem 1.4rem 2.6rem var(--m)}
+.diptyque .mots{padding:1.9rem var(--m) 2.6rem 1.4rem;display:grid;gap:1.1rem;align-content:start}
+/* affiche : photo pleine page, nom dans un aplat d'angle */
+.affiche{position:relative;min-height:min(94svh,64rem);display:grid;align-items:end;justify-items:start;color:var(--clair)}
+.affiche>.ph{position:absolute;inset:0}
+.affiche .bloc{position:relative;background:var(--fonce);padding:clamp(1.6rem,3.4vw,3.6rem) clamp(1.6rem,4vw,4.4rem) clamp(1.6rem,3.4vw,3.6rem) var(--m);display:grid;gap:1.4rem;max-width:min(52rem,60vw)}
+.affiche h1{font-size:min(clamp(2.8rem,7.4vw,8rem),calc(49vw / var(--long)))}
+.affiche .btn{background:var(--clair);color:var(--fonce)}
+/* corps */
+.s{padding:clamp(4rem,9vw,8.5rem) var(--m)}
+.sem{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:2.5rem clamp(2rem,6vw,7rem)}
+.sem .cote{display:grid;gap:1rem;align-content:start}.note{font-size:.95rem;opacity:.78}
+.jour{display:grid;grid-template-columns:6.5rem minmax(0,1fr) minmax(11rem,auto);gap:.3rem 1.4rem;align-items:center;padding:.78rem .9rem;border-radius:.35rem}
+.jour.auj{background:var(--fonce);color:var(--clair);font-weight:600}
+.jour .h{text-align:right;font-variant-numeric:tabular-nums}.jour .h span{white-space:nowrap}
+.piste{position:relative;height:.7rem;border-radius:.2rem;background:color-mix(in srgb,var(--fonce) 9%,transparent)}
+.auj .piste{background:color-mix(in srgb,var(--clair) 20%,transparent)}
+.piste i{position:absolute;top:0;bottom:0;border-radius:.2rem;background:var(--accent)}.auj .piste i{background:var(--clair)}
+.off:not(.auj){opacity:.62}
+.photos{display:grid;grid-template-columns:7fr 4fr;gap:clamp(.8rem,1.6vw,1.6rem);padding:0 var(--m)}
+.photos.inv{grid-template-columns:4fr 7fr}.photos.inv .g{order:2}
+.photos .g{height:min(76vh,46rem)}.photos .p{height:min(54vh,32rem);align-self:end}
+.photos figcaption{grid-column:1/3;font-size:.95rem;opacity:.78;order:3}
+.lieu{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2.5rem clamp(2rem,6vw,7rem);align-items:end}
+.lieu .txt{display:grid;gap:1.4rem;align-self:center}.lieu address{font-style:normal;font-size:clamp(1.2rem,1.7vw,1.6rem);line-height:1.4}
+.lieu iframe{display:block;width:100%;height:min(62vh,34rem);border:0;border-radius:.35rem;background:color-mix(in srgb,var(--fonce) 8%,transparent)}
+.iti{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}.iti a{padding:.5rem 0;font-weight:600}
+.parler{background:var(--fonce);color:var(--clair)}.parler .num{display:inline-block;font-size:clamp(2.5rem,9.4vw,9.5rem);font-weight:var(--gras);letter-spacing:-.03em;line-height:1.1;text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums;margin:.15em 0 .3em}
+.parler .mel{font-size:clamp(1.5rem,4.2vw,4rem);overflow-wrap:anywhere;white-space:normal}
+.parler .num:hover{text-decoration:underline;text-decoration-thickness:.05em}
+.liens{display:flex;flex-wrap:wrap;gap:.3rem 2rem;font-size:1.1rem}.liens a{padding:.5rem 0;overflow-wrap:anywhere}
+.suite{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.5rem clamp(2rem,6vw,7rem)}.suite p+p{margin-top:1rem}.suite div p{max-width:58ch}
+footer{padding:2rem var(--m) 3rem;font-size:.95rem}footer summary{cursor:pointer;padding:.6rem 0;font-weight:600}
+footer dl{display:grid;grid-template-columns:minmax(9rem,14rem) 1fr;gap:.6rem 1.5rem;padding:1rem 0;max-width:60rem}footer dt{font-weight:600}
+.barre{display:none}
+@media(max-width:760px){
+.info{font-size:.85rem}
+.faisceau{display:flex;flex-direction:column;min-height:0}.faisceau .menu{flex-direction:row;padding:1rem var(--m)}
+.faisceau .ph{height:43svh;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%)}
+.faisceau .mots{align-self:stretch;margin:0;padding:1.8rem var(--m) 2.6rem;gap:1.1rem}
+.faisceau h1,.diptyque h1,.affiche h1{font-size:min(4rem,calc(84vw / var(--long)))}
+.diptyque{min-height:0;grid-template-rows:auto 40svh auto auto}.diptyque .menu{justify-content:flex-start}.diptyque .ph{min-height:0}
+.diptyque h1{grid-column:1/3;text-align:left;padding:1.6rem var(--m) .8rem}.diptyque .mots{grid-column:1/3;padding:0 var(--m) 2.4rem}
+.affiche{display:block;min-height:0}.affiche>.ph{position:static;width:100%;height:50svh}.affiche .bloc{max-width:none;margin:-3.2rem 1.6rem 0 0;padding:1.6rem 1.4rem 2.2rem var(--m);gap:1.1rem}
+.affiche{background:linear-gradient(var(--clair),var(--clair))}
+.sem,.lieu,.suite{grid-template-columns:minmax(0,1fr)}
+.jour{grid-template-columns:5.8rem minmax(0,1fr);padding:.7rem .7rem;margin-inline:-.7rem}.jour .piste{grid-column:1/3;order:3}
+.photos,.photos.inv{grid-template-columns:1fr}.photos .g{height:58svh}.photos .p{height:40svh;width:72%;justify-self:end}.photos.inv .g{order:0}.photos.inv .p{justify-self:start}.photos figcaption{grid-column:1}
+.lieu iframe{height:46svh}
+footer{padding-bottom:6.5rem}footer dl{grid-template-columns:1fr;gap:.2rem}footer dd{margin-bottom:.8rem}
+.barre{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:fixed;inset:auto 0 0;z-index:5;background:var(--fonce);color:var(--clair);padding-bottom:env(safe-area-inset-bottom)}
+.barre a{display:grid;place-items:center;min-height:3.5rem;font-weight:600;text-decoration:none}.barre a:first-child{background:var(--accent);color:#fff}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Boutique Forge et Céramiques", "address": {"@type": "PostalAddress", "streetAddress": "43 Rue de la République", "postalCode": "82000", "addressLocality": "Montauban", "addressCountry": "FR"}, "email": "forgesardus@hotmail.fr", "geo": {"@type": "GeoCoordinates", "latitude": 44.01713, "longitude": 1.35311}, "telephone": "+33563639397", "sameAs": ["https://www.facebook.com/1866586320276032"]}</script></head><body><div class="info">Maquette proposée à Boutique Forge et Céramiques, à valider ensemble</div><main><section class="ouv faisceau" style="--long:6.00"><nav class="menu" aria-label="Menu"><a href="#adresse">Adresse</a><a href="#contact">Contact</a></nav><div class="ph"><img src="../photos/deco-1.webp" srcset="../photos/deco-1-s.webp 720w, ../photos/deco-1.webp 1500w" sizes="(max-width:760px) 100vw, 50vw" width="1500" height="1000" alt="Photo d&#x27;illustration" fetchpriority="high"></div><div class="mots"><h1>Boutique Forge et Céramiques</h1><p>Boutique de cadeaux et décoration, 43 rue de la République à Montauban.</p><div class="acts"><a class="btn" href="tel:+33563639397">Appeler</a><a href="https://www.google.com/maps/search/?api=1&query=Boutique%20Forge%20et%20C%C3%A9ramiques%2C%2043%20rue%20de%20la%20R%C3%A9publique%2C%2082000%20Montauban" target="_blank" rel="noopener">Voir l'itinéraire</a></div></div></section><figure class="photos inv"><div class="g"><img src="../photos/deco-2.webp" srcset="../photos/deco-2-s.webp 720w, ../photos/deco-2.webp 1500w" sizes="(max-width:760px) 100vw, 64vw" width="1500" height="1000" alt="Photo d&#x27;illustration" loading="lazy"></div><div class="p"><img src="../photos/deco-3.webp" srcset="../photos/deco-3-s.webp 720w, ../photos/deco-3.webp 1500w" sizes="(max-width:760px) 72vw, 36vw" width="1500" height="1000" alt="Photo d&#x27;illustration" loading="lazy"></div><figcaption>Photos d'illustration, à remplacer par les vôtres.</figcaption></figure><section class="s lieu" id="adresse"><div class="txt"><h2>Venir nous voir</h2><address>Boutique Forge et Céramiques<br>43 rue de la République<br>82000 Montauban</address><div class="iti"><a href="https://www.google.com/maps/search/?api=1&query=Boutique%20Forge%20et%20C%C3%A9ramiques%2C%2043%20rue%20de%20la%20R%C3%A9publique%2C%2082000%20Montauban" target="_blank" rel="noopener">Google Maps</a><a href="https://waze.com/ul?ll=44.01713%2C1.35311&amp;navigate=yes" target="_blank" rel="noopener">Waze</a><a href="https://maps.apple.com/?daddr=44.01713%2C1.35311" target="_blank" rel="noopener">Plans sur iPhone</a></div></div><iframe title="Plan d'accès" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=1.34911%2C44.01493%2C1.35711%2C44.01933&amp;layer=mapnik&amp;marker=44.01713%2C1.35311"></iframe></section><section class="s parler" id="contact"><h2>Nous appeler</h2><a class="num" href="tel:+33563639397">05 63 63 93 97</a><div class="liens"><a href="mailto:forgesardus@hotmail.fr">forgesardus@hotmail.fr</a><a href="https://www.facebook.com/1866586320276032" target="_blank" rel="noopener">Facebook</a></div></section><section class="s suite"><h2>Ce site est une maquette</h2><div><p>Elle a été préparée pour Boutique Forge et Céramiques avec les informations déjà publiques. Il reste à y mettre vos photos, vos textes, vos produits ou vos prestations, puis votre propre adresse internet.</p><p>Pour la modifier ou la mettre en ligne, répondez à l'email de Jonathan Divialle Cecile.</p></div></section></main><footer><details><summary>Mentions légales</summary><dl><dt>Éditeur du site</dt><dd>Raison sociale, forme juridique et SIREN à compléter<br>Boutique Forge et Céramiques, 43 rue de la République, 82000 Montauban</dd><dt>Contact</dt><dd>05 63 63 93 97, forgesardus@hotmail.fr</dd><dt>Directeur de la publication</dt><dd>Nom du responsable à compléter</dd><dt>Hébergement</dt><dd>Nom, adresse et téléphone de l’hébergeur à compléter</dd><dt>Conception</dt><dd>Jonathan Divialle Cecile</dd><dt>Données personnelles</dt><dd>Ce site ne dépose aucun cookie publicitaire ni de mesure d’audience et ne collecte aucune donnée personnelle.</dd><dt>Sources</dt><dd>Informations pratiques : Overture Maps. Plan : © contributeurs OpenStreetMap, licence ODbL. Photos d’illustration : Pexels.</dd></dl></details></footer><nav class="barre" aria-label="Actions rapides"><a href="tel:+33563639397">Appeler</a><a href="https://www.google.com/maps/search/?api=1&query=Boutique%20Forge%20et%20C%C3%A9ramiques%2C%2043%20rue%20de%20la%20R%C3%A9publique%2C%2082000%20Montauban" target="_blank" rel="noopener">Itinéraire</a></nav><script>var D=null;
+(function(){if(!D)return;function f(m){m%=1440;var h=Math.floor(m/60),n=m%60;return h===0&&!n?'minuit':h+' h'+(n?' '+(n<10?'0':'')+n:'')}
+function p(t){t=t.split(':');return t[0]*60+ +t[1]}var J=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
+function maj(){var q={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){q[x.type]=x.value});
+var j=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(q.weekday),n=q.hour*60+ +q.minute,t='';
+document.querySelectorAll('.jour').forEach(function(e,i){e.classList.toggle('auj',i===j);if(i===j)e.setAttribute('aria-current','date');else e.removeAttribute('aria-current')});
+[-1,0].forEach(function(k){(D[(j+k+7)%7]||[]).forEach(function(v){var a=p(v[0])+k*1440,b=p(v[1])+k*1440;if(b<=a)b+=1440;if(!t&&n>=a&&n<b)t=b-a>=1439?'Ouvert en ce moment':"Ouvert jusqu'à "+f((b+1440)%1440)})});
+for(var k=0;k<8&&!t;k++)(D[(j+k)%7]||[]).forEach(function(v){var a=p(v[0]);if(!t&&(k||a>n))t='Fermé, ouvre '+(k===0?'':k===1?'demain ':J[(j+k)%7]+' ')+'à '+f(a)});
+document.querySelectorAll('.live').forEach(function(e){e.textContent=t;e.hidden=!t})}
+maj();setInterval(maj,60000)})();
+</script></body></html>
